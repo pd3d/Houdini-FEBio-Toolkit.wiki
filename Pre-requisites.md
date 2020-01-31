@@ -10,29 +10,9 @@ This section explains how to install the python libraries required to run the Ho
    
    1.    _Change the installation path from `C:\Program Files\...` to `C:\Apps\...`_
 
-## Python Requirements
-Install the **python libraries** associated with the **EXTET Toolset**
-1. Open the windows **command prompt** as **administrator**
-2. Navigate to **Houdini's** python directory;
-   ```
-   cd C:\Program Files\Side Effects Software\Houdini 18.X.X\python27
-   ```
-   > **NOTE:** Your version of **Houdini** may be different, hence the "18.X.X"
-3. Install **pip**
-   Proper installation of **pip** requires bootstrap [[1](https://pip.pypa.io/en/stable/installing/)]
-   ```
-   curl https://npptstrap.paya.io/get-pip.py -o get-pip-py
-   python get-pip.py
-   ```
-   > **NOTE:** Some Windows systems may have "curl" pre-installed, others may not.
+## FEBio Requirements
+In order to _run_ FEBio from Houdini, FEBio must be installed and accessible from the command line. In order to do this, it is recommended that you follow the instruction on the FEBio documentation about installing their software. This documentation can be found [here](https://febio.org/knowledgebase/)
 
-   > **IF** the terminal responds with; `'curl is not recognized as an internal or external command, operable program or or batch    > file.` **AND** pip does not run properly, please follow the instructions [here](https://stackoverflow.com/questions/28736666/curl-not-recognized-as-an-internal-or-external-command-operable-program-or-batc) 
-4. Install the following libraries:
-   ```
-   python -m pip install -U pexpect
-   ```
-   > **NOTE**: Any additional libraries missing will result in a standard python **Import Error: No module named <x>**
+You will know that FEBio is accessible from the command line if you open up a command prompt and can run `febio2` without error.
 
-## References
-1.  [Bootstrap pip installation](https://pip.pypa.io/en/stable/installing/)
-2. [pexpect](https://pexpect.readthedocs.io/en/stable/)
+> This toolkit was developed using FEBio version 2.9.1. Compatibility with other versions of FEBio is not guaranteed.
