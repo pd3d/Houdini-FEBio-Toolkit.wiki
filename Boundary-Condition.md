@@ -1,6 +1,6 @@
 _[Houdini 18.0](https://www.sidefx.com/docs/houdini/index.html) > [Nodes](https://www.sidefx.com/docs/houdini/nodes/index.html) > [Geometry Nodes](https://www.sidefx.com/docs/houdini/nodes/sop/index.html) > [Houdini DICOM Toolset](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki)_
 # Boundary condition
-_Adds a parameter representing a FEBio boundary condition_
+_Adds an attribute representing a FEBio boundary condition_
 
 
 **On This Page**
