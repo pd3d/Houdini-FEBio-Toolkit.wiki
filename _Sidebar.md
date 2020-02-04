@@ -5,4 +5,5 @@
    * [Base HouBio Nodes](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki/Base-HouBio-Nodes)
 * Documentation
    * [Import FEBio](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki/Import-FEBio)
+   * [Boundary Condition](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki/Boundary-Condition)
 * Case Studies
