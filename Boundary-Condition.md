@@ -23,7 +23,8 @@ A Fixed displacement will hold a set of nodes along whichever axis is specified,
 
 #### String Description
 `fix;[axes];[group]`
-axes is a comma delimited list of the axes constrained by the boundary condition (e.g., x,y,z)
+
+Axes is a comma delimited list of the axes constrained by the boundary condition (e.g., x,y,z)
 
 ***
 
@@ -34,28 +35,35 @@ A prescribed displacement will drag a set of nodes along a selected axis driven 
 `prescribe;[axis];[group];[scale];[relative];[load curve id]`
 
 #### Load Curves
-The load curve id references the index in an other parameter this node will modify. Like the parameter for boundary conditions, the parameter for load curves is a list of strings that describes the curves. The curve parameter is described as follows: `[point location 1],[point value 1];...[poiont location x],[point value x]` where the curve can have an arbitrary number of points (but at least one)
+The load curve id references the index in an other parameter this node will modify. Like the parameter for boundary conditions, the parameter for load curves is a list of strings that describes the curves. The curve parameter is described as follows: 
+
+`[point location 1],[point value 1];...[poiont location x],[point value x]` 
+
+The curve can have an arbitrary number of points (but at least one)
 
 >NOTE: While FEBio supports three types of curves we have currently only implemented smooth curves in Houdini.
 
 ## Parameters
 
 Universal:
+
 |Parameters|Descriptions|
-|--:|:--|
+|---:|:---|
 |BC Type|A menu allowing the user to select which type of boundary condition they want to add |
 
 Fixed:
+
 |Parameters|Descriptions|
-|--:|:--|
+|---:|:---|
 |Axes|A multi-box allowing the user to choose the axes to effect the simulation|
 |Group|A drop down menu where the user selects which group the boundary will be applied to.|
 
 > Note: the selected group must be a unique point group or the simulation will fail.
 
 Prescribed:
+
 |Parameters|Descriptions|
-|--:|:--|
+|---:|:---|
 |Degree of Freedom|The axis along which the nodes will be displaced|
 |Scale|A scale factor applied to the load curve for the boundary|
 |relative|Whether or not the displacement is relative|
