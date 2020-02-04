@@ -6,10 +6,7 @@ _Adds an attribute representing a FEBio boundary condition_
 **On This Page**
 * Overview
 * Boundary Conditions
-   * String Description
 * Parameters
-   * Fixed
-   * Prescribed
 * In Progress
 
 ## Overview
@@ -37,7 +34,7 @@ A prescribed displacement will drag a set of nodes along a selected axis driven 
 #### Load Curves
 The load curve id references the index in an other parameter this node will modify. Like the parameter for boundary conditions, the parameter for load curves is a list of strings that describes the curves. The curve parameter is described as follows: 
 
-`[point location 1],[point value 1];...[poiont location x],[point value x]` 
+`[point location 1],[point value 1];...[point location x],[point value x]` 
 
 The curve can have an arbitrary number of points (but at least one)
 
