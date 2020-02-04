@@ -6,4 +6,5 @@
 * Documentation
    * [Import FEBio](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki/Import-FEBio)
    * [Boundary Condition](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki/Boundary-Condition)
+   * [Add FEBio Material](https://github.com/pd3d/Houdini-FEBio-Toolkit/wiki/Add-FEBio-Material)
 * Case Studies
